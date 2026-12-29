@@ -2,6 +2,10 @@
 
 Tudo o que mudou no Alfred, da versão mais nova para a mais antiga.
 
+## 4.8.1 (29/12/2026)
+
+- Depois de atualizar, ele sempre abre de novo sozinho. Às vezes a versão nova desistia enquanto a antiga ainda fechava
+
 ## 4.8.0 (29/12/2026)
 
 - Changelog: em Configurações, Novidades, tudo o que mudou em cada versão, desde a 3.0
