@@ -1,0 +1,164 @@
+# Changelog
+
+Tudo o que mudou no Alfred, da versão mais nova para a mais antiga.
+
+## 4.8.0 (29/12/2026)
+
+- Changelog: em Configurações, Novidades, tudo o que mudou em cada versão, desde a 3.0
+- Versão nova chega sozinha: quando sair uma, ele avisa, mostra o que mudou desde a sua e troca com um clique em Atualizar
+
+## 4.7.1 (29/12/2026)
+
+- A mensagem não some mais sozinha: mouse que passa, lembrete, conversa em volta ou outro pedido não cancelam. Só você cancela, e se ela sair da tela ele diz como o envio acabou
+- “Sim, pode mandar o PDF”, “aham, manda” e “sim, manda pro Gabriel” também valem como sim
+- Fantasia nova: máscara de homem-morcego, em Configurações, Personalizar
+
+## 4.7.0 (29/12/2026)
+
+- Nome novo: agora ele se chama Alfred. Vale também Alfredo, Alfreda, Alfredi e Alfredinho, dito de qualquer jeito
+- Mandar print, foto e arquivo: “manda esse print para o João”, “tira um print e manda pra mãe”, “manda o PDF que eu baixei para a Ana dizendo segue o trabalho”. Ele mostra a prévia e pergunta antes
+- O botão WhatsApp aparece ao recortar a tela e na aba Arquivos. Arrastar um arquivo para a ilha com uma mensagem aberta já anexa, e Ctrl+V no balão também
+- “Legenda: olha isso” escreve embaixo da foto, “não é esse” troca o arquivo, e “responde com esse print” manda para quem acabou de escrever
+- Enquanto a foto vai, dá para continuar digitando em outra janela, e o que você tinha copiado volta para o lugar
+
+## 4.6.0 (29/12/2026)
+
+- Responda pela ilha: chegou mensagem no WhatsApp, ela aparece em um balão com a foto e o nome. Clique em Responder ou diga “Alfred, responde que já tô indo”
+- “Quem me mandou mensagem?”: ele mostra as conversas esperando, lê em voz alta e pergunta se quer responder. Vale também “lê a mensagem da Ana” e “responde a mãe dizendo te ligo já”
+- Sem atrapalhar: a mensagem não tira o teclado de onde você está, espera o foco acabar e não aparece por cima de jogo em tela cheia. Em Configurações dá para esconder o texto, tirar os grupos ou desligar
+- WhatsApp sem piscar: procurar, escrever e enviar agora acontece por trás, sem a janela pular na tela
+- A pesquisa do WhatsApp fica limpa depois de cada mensagem, e um nome esquecido lá não atrapalha mais a próxima busca
+- Não abriu a conversa? O cartão diz o motivo de verdade, guarda o texto e tem um botão para tentar de novo
+
+## 4.5.1 (28/12/2026)
+
+- Dizer “Alfred” no meio de uma mensagem ou do ditado não recomeça mais a escuta: o nome sai no texto, como qualquer palavra
+
+## 4.5.0 (28/12/2026)
+
+- WhatsApp: a mensagem agora aparece em um balão de conversa. As palavras entram enquanto você fala, o relógio vira ✓✓ quando sai
+- Refazer: entendeu errado? O botão apaga o texto e já escuta de novo. Falando, vale “de novo”, “apaga”, “tá errado” ou “não, fala que eu chego às nove”
+- Pergunta e bipe: ele pergunta “posso mandar para a mãe?” e dá dois bipes quando já pode responder. Outros dois bipes avisam que o comando foi entendido
+- Balão vazio: “fale ou digite a mensagem”. Dá para escrever ali mesmo, corrigir pelo lápis e terminar só com o Enter
+- Pessoa errada? “Não, é para a Maria” troca o contato e guarda o texto
+- Avisos da ilha refeitos: o que você pediu acende, o rosto reage e um anel se fecha quando a tarefa foi feita
+- Bipes e pergunta falada podem ser desligados em Configurações
+
+## 4.4.0 (28/12/2026)
+
+- Escolha a voz: em Configurações, Voz, há quatro vozes para ouvir antes de escolher. Mordomo é grave e calma, com um toque de computador; Cadu e Jeff são novas
+- O R voltou: ele engolia a letra em palavras como “treino” e “prova”
+- Velocidade e tom: ajuste nas Configurações ou diga “fala mais devagar”, “fala mais grave” e “fala normal”
+- Trocar falando: “usa a voz do Cadu”, “fala como o mordomo”, “troca de voz” e “responde em voz alta”
+
+## 4.3.0 (28/12/2026)
+
+- Mapa mental: aba nova. Escreva os ramos com Tab e Enter, ou diga “cria um mapa mental sobre derivadas” e a IA monta. Dá para copiar como imagem
+- Jogos: aba com a capa e as horas dos seus jogos da Steam, Epic e Xbox. “Joga Dead by Daylight” abre direto
+- Arquivos: arraste para a ilha e converta fotos, junte em um PDF ou compacte. Também arruma a pasta Downloads e acha os grandes e os repetidos
+- WhatsApp borrado: “borra o WhatsApp” embaça as conversas para quem está atrás, e abre só em volta do mouse. “Tira o borrão” desliga
+- Cuidados: lembretes de beber água, descansar os olhos e alongar, em Configurações, Cuidados e avisos
+- Avisos do PC: memória ou processador no limite, disco quase cheio, internet que caiu e download que terminou
+- Ilha: três modelos em Configurações, Aparência: rosto e hora, só o rosto, ou completa, com data, tempo e bateria. Um ponto mostra quando a câmera ou o microfone estão em uso
+- Sistema: a aba virou um mapa do PC, com cada peça em volta do Alfred
+- Voz: a onda do som voltou a crescer com a sua voz, mesmo com microfone baixo ou barulho no quarto
+
+## 4.2.0 (28/12/2026)
+
+- Modos: crie os seus em Configurações, Modos. “Modo jogo” abre tudo e põe cada janela no lugar; “sair do modo jogo” fecha só o que ele abriu
+- Roda do mouse: segure Alt + X, aponte e solte. Ela muda conforme o lugar: pasta, navegador, programa ou área de trabalho
+- Tradutor: selecione um texto em qualquer programa e aperte Ctrl + Alt + R para traduzir, ver o significado ou pedir a explicação
+- Meu dia: “como tá meu dia?” junta o tempo, as aulas, as provas, as tarefas e as notícias. “Vai chover amanhã?” também funciona
+- Desligar: “desliga o PC em 1 hora”, também suspender e reiniciar, com a contagem na ilha, aviso um minuto antes e botão de cancelar
+- Ilha: escolha os botões que aparecem ao passar o mouse, em Configurações, Roda e botões
+- Voz: duas respostas seguidas não deixam mais a segunda muda
+
+## 4.1.0 (28/12/2026)
+
+- Memória: a teia ganhou vida, com fios de luz, profundidade e um pulso que corre entre as lembranças
+- Mouse: uma luz acompanha o ponteiro nos botões e cartões, e o clique solta uma onda
+- Início: fundo animado que segue o mouse, números que rolam e cartões que reagem
+- Movimento: a marca do menu e das opções desliza, e as listas se rearrumam sem pular
+- Botões: tudo realinhado, no painel e nas Configurações
+
+## 4.0.2 (28/12/2026)
+
+- Memória: “apaga essa memória” apaga de verdade, e ele só diz que apagou depois de conferir
+- Voz: ouve um pedido e para. Para seguir ouvindo, ligue “Continuar ouvindo” em Configurações, Voz
+- Voz: entende “abre o Claude” mesmo quando ouve “Cloud”
+- WhatsApp: a mensagem recusada sai da conversa, e nunca se junta com a próxima
+
+## 4.0.1 (28/12/2026)
+
+- Memória: o lápis agora edita ali mesmo, texto e assunto, sem abrir outro programa
+- WhatsApp por trás: a mensagem vai sem a janela aparecer na frente
+
+## 4.0.0 (28/12/2026)
+
+- Visual novo: preto com verde-limão, menu na lateral e Início com cartões
+- Um reflexo corre pela borda da ilha enquanto você fala, e ela acende quando o Alfred responde
+- WhatsApp de cara nova: acha a pessoa pelo nome nas suas conversas, mostra foto e balão, e só manda com o seu "sim"
+- Mais de uma pessoa com o mesmo nome? Ele mostra a lista e você diz "o segundo" ou o sobrenome
+- Memória: "lembra que minha namorada se chama Ana". Ele também aprende conversando e usa isso nas respostas
+- A memória é uma pasta de notas ligadas, que abre no Obsidian e mostra a mesma teia
+- Configurações numa janela própria, com busca
+- Personalize o rosto: cores, visor, olhos, boné, coroa, fones e mais
+- Tocando música, a ilha mostra a capa e o nome, e o contorno pulsa na batida
+
+## 3.6.0 (28/12/2026)
+
+- Ouve o próprio nome bem melhor: falado rápido, baixinho, de longe ou emendado, "Alfred abre o YouTube"
+- Na dúvida, confere em silêncio antes de abrir: "falei com o Alfred" e "oi, Joana" não contam
+- O rosto fala junto quando ele responde em voz alta, no ritmo do que está dizendo
+- Chamar pelo nome interrompe uma resposta falada
+
+## 3.5.0 (28/12/2026)
+
+- Prova chegando: o Alfred diz quanto estudar por dia e já abre o foco na matéria
+- "Estudar física", "quanto eu preciso estudar hoje?", "quero estudar 8 horas para a prova de física"
+- Lembrete à tarde quando ainda falta estudo do dia
+
+## 3.4.0 (27/12/2026)
+
+- O Início dá bom dia e conta o que você tem pela frente
+- "O que eu tenho amanhã?", "quando é a prova de física?", "já entreguei o relatório"
+- Aula e nota ditas do jeito natural vão direto para a grade e para as Médias
+- Cancela um alarme pelo horário, muda o brilho e diz a bateria
+- Entende mais jeitos de falar: "põe no mudo", "tá muito alto", "acorda eu 6 e meia"
+- Telas vazias com exemplos que você só clica
+
+## 3.3.0 (27/12/2026)
+
+- Modo estudo: abre o Teams, a aba Foco e a sua playlist no Spotify de uma vez
+- Ditado: o que você fala é escrito onde o cursor estiver, em qualquer programa
+- Manda mensagem no WhatsApp por voz, sempre pedindo o seu ok antes
+- Não inventa mais comandos com barulho ou com a fala cortada
+- Dizer só "Alfred" no meio da conversa não desliga mais o microfone
+
+## 3.2.0 (27/12/2026)
+
+- Chamou uma vez, pode pedir várias coisas seguidas: ele ouve até você dizer "cancelar"
+- O que você fala aparece na tela, palavra por palavra
+- O Alfred ganhou um rosto, que ouve, pensa e comemora
+- A onda do som ficou lisa, mesmo enquanto ele entende a fala
+- Abre a página do canal que você pedir no YouTube, e o último vídeo dele
+
+## 3.1.0 (27/12/2026)
+
+- Ícones de traço animados, que se desenham e reagem ao mouse
+
+## 3.0.2 (27/12/2026)
+
+- Pesquisa vai sempre para o Google, a não ser que você diga YouTube
+
+## 3.0.1 (27/12/2026)
+
+- Fecha as guias do navegador por site, ou todas menos uma
+- Música só vai para o Spotify quando você diz Spotify; sem isso, é no YouTube
+
+## 3.0.0 (27/12/2026)
+
+- Cartão pequeno ao passar o mouse, com volume de arrastar
+- Toca a música ou o artista que você pedir no Spotify
+- Área de trabalho, janelas, canal do Discord e Bluetooth por comando
+- Respostas da IA mais rápidas, num cartão que não cobre a tela
