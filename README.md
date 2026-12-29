@@ -8,11 +8,19 @@ Um assistente que mora numa ilha no topo da tela do Windows. Você fala ou digit
 
 ## Como ele é
 
-<img src="imagens/painel.png" width="100%" alt="A ilha tocando uma música e o painel aberto no Início, com o dia, as tarefas, os alarmes e o foco">
+Clique na ilha e ela vira um painel com o seu dia, as tarefas e a música que está tocando.
 
-<img src="imagens/mensagens.png" width="100%" alt="O cartão que pergunta antes de mandar uma mensagem no WhatsApp e o que mostra uma mensagem que chegou">
+<img src="imagens/painel.gif" width="100%" alt="A ilha tocando uma música se abre no painel do Início, passa para as Tarefas e volta a ser uma ilha pequena">
 
-Nomes, tarefas e mensagens das fotos são inventados.
+**Mandar mensagem falando.** Ele mostra como a mensagem vai ficar e só manda depois do seu ok.
+
+<img src="imagens/mensagem.gif" width="100%" alt="A pessoa fala: manda mensagem pro Bruno Lima dizendo que eu chego em dez minutos. O Alfred mostra a mensagem, pergunta se pode mandar e envia">
+
+**Responder sem abrir o WhatsApp.** A mensagem que chegou aparece na ilha, e você responde falando.
+
+<img src="imagens/resposta.gif" width="100%" alt="Chega uma mensagem do Bruno Lima perguntando se a pessoa vem estudar. Ela fala: responde que eu já tô indo. O Alfred mostra a resposta e envia">
+
+Nomes, tarefas e mensagens são inventados.
 
 ## Baixar
 
