@@ -33,3 +33,7 @@ O que mudou em cada versão está no [changelog](CHANGELOG.md).
 ## Seus dados
 
 Tarefas, memórias e ajustes ficam no seu PC. As perguntas para a IA vão para o Gemini, do Google, com a chave grátis que cada pessoa cria. Para saber se há versão nova, ele consulta esta página, sem mandar nada seu.
+
+## Licença
+
+O Alfred é de **Pedro Meirelles**. É grátis para baixar e usar, mas o código e os materiais são dele: copiar, revender ou republicar sem permissão não é liberado. Os detalhes estão no arquivo [LICENSE](LICENSE).
