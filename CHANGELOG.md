@@ -2,6 +2,10 @@
 
 Tudo o que mudou no Alfred, da versão mais nova para a mais antiga.
 
+## 4.8.2 (29/12/2026)
+
+- Com música ou vídeo tocando, a ilha se esconde como sempre e não fica mais pulsando. A borda só acende quando ele ouve ou fala
+
 ## 4.8.1 (29/12/2026)
 
 - Depois de atualizar, ele sempre abre de novo sozinho. Às vezes a versão nova desistia enquanto a antiga ainda fechava
