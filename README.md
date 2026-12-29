@@ -1,8 +1,18 @@
+<img src="imagens/alfred.svg" width="100%" alt="Alfred, um assistente em português que mora no topo da tela do Windows">
+
 # Alfred
 
 Um assistente que mora numa ilha no topo da tela do Windows. Você fala ou digita, e ele faz: abre programas, põe música, manda mensagem no WhatsApp com o seu ok, faz contas, cuida de tarefas, provas e alarmes, traduz e responde perguntas.
 
 É grátis, em português, e entende a sua voz no próprio PC.
+
+## Como ele é
+
+<img src="imagens/painel.png" width="100%" alt="A ilha tocando uma música e o painel aberto no Início, com o dia, as tarefas, os alarmes e o foco">
+
+<img src="imagens/mensagens.png" width="100%" alt="O cartão que pergunta antes de mandar uma mensagem no WhatsApp e o que mostra uma mensagem que chegou">
+
+Nomes, tarefas e mensagens das fotos são inventados.
 
 ## Baixar
 
