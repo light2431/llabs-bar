@@ -2,6 +2,26 @@
 
 Tudo o que mudou no Alfred, da versão mais nova para a mais antiga.
 
+## 5.0.0 (30/12/2026)
+
+- Responder com áudio: quando a mensagem aparecer na ilha, toque no botão de áudio ou diga “Alfred, responde com áudio”. Ele para de gravar sozinho, deixa você ouvir e só manda com o seu sim
+- Também vale “grava um áudio para a mãe”. No WhatsApp ele chega como mensagem de voz, com o botão de tocar
+- Ele não acorda mais do nada: antes de abrir, confere uma segunda vez se o que ouviu foi mesmo o nome dele
+- Página nova em Configurações, Desempenho: quanto o Alfred pesa agora, o que ocupa espaço e três jeitos de animar. Ou diga “quanto você está pesando?” e “fica mais leve”
+- Bem mais leve: fechado, quase não usa o processador e ocupa um terço a menos de memória. A voz sai da memória quando não está em uso
+- Ele entende muito mais jeitos de pedir as mesmas coisas, sem cair na IA. Na dúvida, pergunta “Era para…?” em vez de inventar
+- WhatsApp: acha a pessoa mesmo quando a voz escreve o nome de outro jeito, como Mateus e Matheus, ou quando o nome salvo tem emoji
+- WhatsApp: responder ficou mais rápido, e se ele disser que não deu, a mensagem não sai depois
+- “Manda um oi pra Ana”, “manda parabéns pro João” e “pede pra Ana trazer o caderno” também funcionam
+- Spotify: tocar ficou mais rápido e certo, sem tirar da frente a janela que você está usando. “Volta a música” com ela pausada continua de onde parou
+- A ilha solta gotas: puxe para o lado para trocar de música. Com música e timer juntos, a contagem pinga para o lado
+- Jogue um aviso ou uma mensagem para o lado, e ele sai de cena. A capa também troca de música quando você arrasta
+- O rosto brinca: faça carinho, aperte, puxe. Ele dança com a música e acompanha o que você digita
+- O anel do Foco gira com a mão, e as abas se arrastam para mudar de ordem
+- A capa e o rosto viajam de uma tela para a outra em vez de sumir e aparecer, e o painel abre sem tranco
+- Páginas novas em Configurações: Gestos, com um Alfred de brinquedo mostrando cada um, e O que pedir, com frases prontas
+- Conta direta: “72 km/h em m/s”, “15% de 80” e “5 milhas são quantos km” respondem na hora
+
 ## 4.11.0 (30/12/2026)
 
 - Rotinas: “Alfred, quando eu falar cheguei, abre o Spotify, coloca Tame Impala e bota o volume em 30”. Depois é só dizer “Alfred, cheguei”
