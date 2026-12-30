@@ -2,6 +2,22 @@
 
 Tudo o que mudou no Alfred, da versão mais nova para a mais antiga.
 
+## 5.0.3 (30/12/2026)
+
+- Ele não joga mais fora o que você falou: pedido emendado no “Alfred”, dito depressa ou repetido várias vezes sumia, e ele fechava calado
+- Quando não entende, avisa e continua ouvindo para você repetir
+
+## 5.0.2 (30/12/2026)
+
+- WhatsApp: contato com número cadastrado agora abre sempre pelo número. Com duas pessoas de nome igual, a mensagem podia ir para a errada
+- Duas pessoas com o mesmo nome: com uma só cadastrada, vai direto para ela; com nenhuma ou com as duas, ele pergunta qual
+- O cartão mostra o número do contato antes de enviar, e a foto errada guardada é trocada pela certa
+- Entre duas conversas de nome igual, ele confere a foto ou a última mensagem antes de abrir
+
+## 5.0.1 (30/12/2026)
+
+- Quem gravou a própria voz não faz mais o Alfred desconfiar do nome a cada frase dita perto dele: a gravação ajuda, mas não decide sozinha.
+
 ## 5.0.0 (30/12/2026)
 
 - Responder com áudio: quando a mensagem aparecer na ilha, toque no botão de áudio ou diga “Alfred, responde com áudio”. Ele para de gravar sozinho, deixa você ouvir e só manda com o seu sim
