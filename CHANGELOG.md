@@ -2,6 +2,36 @@
 
 Tudo o que mudou no Alfred, da versão mais nova para a mais antiga.
 
+## 4.11.0 (30/12/2026)
+
+- Rotinas: “Alfred, quando eu falar cheguei, abre o Spotify, coloca Tame Impala e bota o volume em 30”. Depois é só dizer “Alfred, cheguei”
+- Rotinas que começam sozinhas: quando um programa abre ou fecha, numa hora marcada ou quando o PC liga
+- Página nova em Configurações, Rotinas: escreva a frase inteira ou monte passo a passo, com dias, horário e modelos prontos
+- Volume de cada programa: “abaixa só o jogo”, “muta o Discord”, “deixa o Chrome em 30”, “muta tudo menos o Spotify”
+- Personalidade: normal, mordomo, zoeiro ou poucas palavras. Escolha em Personalizar ou diga “seja mais zoeiro”
+
+## 4.10.0 (30/12/2026)
+
+- Ele arruma a área de trabalho: diga “arruma meu desktop”, “ajeita meus aplicativos da área de trabalho” ou “minha área de trabalho tá uma zona”
+- Os aplicativos ficam alinhados à esquerda e as pastas à direita. Foto, vídeo, documento e zip soltos vão para a pasta Guardados, separados por tipo
+- Nada é apagado. “Desfaz a arrumação” põe tudo de volta, até depois de reiniciar
+
+## 4.9.1 (30/12/2026)
+
+- O rosto não olha mais para o canto quando o mouse sai da janela: ele acompanha o mouse de verdade
+- Configurações: a gravação da voz para quando você busca outra coisa, e o Início não corta mais com a janela estreita
+
+## 4.9.0 (30/12/2026)
+
+- Ele aprende a sua voz: em Configurações, Voz, toque em Gravar e diga “Alfred” cinco vezes. Ou fale “aprende a minha voz”
+- Depois disso ele percebe mais vezes que foi chamado, principalmente de longe ou falando baixo
+- A gravação não fica guardada, só um resumo do som, no seu PC
+
+## 4.8.3 (29/12/2026)
+
+- Responder mensagem ficou natural: com uma mensagem esperando, diga só “Alfred, responde beleza”. Antes, sem o “que”, a frase ia parar na IA
+- A mensagem que chegou continua na tela enquanto você fala a resposta
+
 ## 4.8.2 (29/12/2026)
 
 - Com música ou vídeo tocando, a ilha se esconde como sempre e não fica mais pulsando. A borda só acende quando ele ouve ou fala
