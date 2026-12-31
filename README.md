@@ -20,11 +20,15 @@ Clique na ilha e ela vira um painel com o seu dia, as tarefas e a música que es
 
 <img src="imagens/resposta.gif" width="100%" alt="Chega uma mensagem do Bruno Lima perguntando se a pessoa vem estudar. Ela fala: responde que eu já tô indo. O Alfred mostra a resposta e envia">
 
+**Ver o que você perdeu.** O que chegou e você não viu fica guardado na ilha. Pare o mouse em cima e a lista abre.
+
+<img src="imagens/perdidas.png" width="100%" alt="A lista O que você perdeu, com quatro conversas do WhatsApp: foto, nome, hora e a última mensagem de cada uma num balão">
+
 Nomes, tarefas e mensagens são inventados.
 
 ## Baixar
 
-1. Baixe o [LLabsBar.zip](https://github.com/light2431/llabs-bar/releases/latest/download/LLabsBar.zip) (uns 480 MB, por causa dos modelos de voz).
+1. Baixe o [LLabsBar.zip](https://github.com/light2431/llabs-bar/releases/latest/download/LLabsBar.zip) (uns 380 MB, por causa dos modelos de voz).
 2. Extraia a pasta inteira para um lugar seu, como Documentos.
 3. Abra o `LLabsBar.exe`. Não precisa instalar.
 
