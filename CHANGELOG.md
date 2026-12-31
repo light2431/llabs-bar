@@ -2,6 +2,44 @@
 
 Tudo o que mudou no Alfred, da versão mais nova para a mais antiga.
 
+## 5.3.0 (31/12/2026)
+
+- O que você perdeu no WhatsApp fica guardado na barra: um símbolo mostra quantas são, e parar o mouse em cima abre a lista
+- Na lista dá para abrir e responder, tirar uma conversa ou limpar tudo. Vale também falar: o que eu perdi no zap
+- Aviso do WhatsApp redesenhado: foto, nome e hora de um lado, e a mensagem sozinha no balão verde, com até duas linhas
+- Mais leve: a voz ocupa metade do espaço, saiu o que ninguém usava e o programa fica apertado no disco
+- Ele apaga sozinho as bibliotecas que as versões antigas deixavam para trás no Windows
+- Quem usa o modelo de voz preciso pode apagar o leve nas Configurações
+- Volume só da voz dele: diga fala mais baixo, ou ajuste nas Configurações
+- Abre e fecha dois programas de uma vez: abre o Discord e o Spotify
+- Corrigido: ao abrir, ele não achava os programas da Microsoft Store
+- Corrigido: se o aviso sumia com o mouse em cima, a barra não respondia até o mouse sair
+
+## 5.2.2 (30/12/2026)
+
+- Dá para tirar o quadradinho que o Windows mostra quando chega mensagem no WhatsApp e ficar só com o aviso da ilha: Ajustes, WhatsApp, “Tirar o aviso do Windows”
+
+## 5.2.1 (30/12/2026)
+
+- O aviso do WhatsApp agora tem o tamanho da barra, com o símbolo do WhatsApp, a foto e a mensagem num balão verde com o nome e a hora
+
+## 5.2.0 (30/12/2026)
+
+- A mensagem do WhatsApp agora chega pequena: só a foto e o texto, numa linha da altura da ilha. Passe o mouse ou clique para abrir a conversa
+- Novo em Ajustes, WhatsApp: escolha o tamanho do aviso e quantos segundos ele fica na tela
+- Mensagem que você já viu não volta mais junto com a próxima, mesmo quando você lê direto no WhatsApp ou no celular
+- Abriu o WhatsApp, o aviso sai da tela sozinho
+- A foto de quem escreveu aparece sempre, até com o WhatsApp fechado ou minimizado
+- Duas pessoas com o mesmo nome não se misturam mais no aviso
+
+## 5.1.0 (30/12/2026)
+
+- Novo: "Alfred, libera espaço no meu computador". Ele conta os arquivos temporários, mostra quanto dá para liberar e só limpa com o seu sim
+- Também entende "limpa os temporários", "modo limpeza", "meu PC tá cheio" e "esvazia a lixeira"
+- Só apaga sobra parada há mais de 3 dias. Vídeo, foto, documento e download ficam onde estão
+- As versões antigas do Alfred agora saem sozinhas da pasta temporária
+- A voz não espera mais pelo controle de mídia do Windows quando ele trava
+
 ## 5.0.3 (30/12/2026)
 
 - Ele não joga mais fora o que você falou: pedido emendado no “Alfred”, dito depressa ou repetido várias vezes sumia, e ele fechava calado
