@@ -2,6 +2,45 @@
 
 Tudo o que mudou no Alfred, da versão mais nova para a mais antiga.
 
+## 5.4.3 (31/12/2026)
+
+- Mensagem do Discord aparece na barra só para ler: a resposta é por lá
+- Corrigido: a conversa não abria quando a mensagem tinha um link muito comprido ou um kkkkkk sem fim
+- Corrigido: com várias mensagens compridas, o cartão passava do fim da tela e escondia o botão Sim, manda
+- Corrigido: recado comprido aparecia cortado enquanto o cartão abria, e a hora caía em cima da última palavra
+- Mensagem sozinha na tela mostra o dobro do texto, e os sinais de negrito e itálico não aparecem mais crus
+- Datas mais espertas: todo dia 10 é o dia 10 do mês, das 13h às 15h começa às 13h, estudar 2 horas não vira duas da manhã, e hoje à meia-noite é a que vem
+- Pode pedir: me lembra de beber água de 2 em 2 horas, me avisa quando der meia-noite, conta regressiva para o ano novo
+- Corrigido: com o computador ocupado, contas simples respondiam que eram pesadas demais
+- Mais leve: para ouvir o nome, ele reservava até 1 GB de memória sem precisar. Agora são no máximo 256 MB
+
+## 5.4.2 (31/12/2026)
+
+- O aviso do WhatsApp chega na hora: antes demorava mais de um segundo, agora aparece em um décimo
+- Nenhuma mensagem se perde: várias seguidas da mesma pessoa ficam todas guardadas, e mais de vinte conversas esperando também
+- Duas pessoas escrevendo ao mesmo tempo: cada uma aparece na sua vez. De três para cima, um aviso só diz quantas são e abre a lista
+- Ligação do WhatsApp aparece na barra enquanto toca, mesmo em tela cheia, e a ligação perdida fica na lista. Clique para ir ao WhatsApp atender
+- O que chegou durante um jogo ou vídeo em tela cheia aparece quando você sai dele
+- Corrigido: mensagens curtas como “ligação caiu” não apareciam
+- Corrigido: o aviso trocava de pessoa bem na hora do clique, e aviso de grupo interrompido por outro não voltava
+- Mais leve com o PC parado: ele não pede mais a lista inteira de avisos ao Windows a cada segundo
+
+## 5.4.1 (31/12/2026)
+
+- Cada um no seu lugar: agora há um símbolo para o WhatsApp e outro para o Discord na barra. Pare o mouse em cima de um e a lista mostra só as mensagens dele
+- Com a barra encolhida, o risquinho fica verde para o WhatsApp, azul para o Discord e metade de cada quando tem mensagem nos dois
+- Abre o Discord e abre o mural também trazem a janela para a frente. Limpa as notificações do WhatsApp não mexe mais nas do Discord
+- Corrigido: um servidor muito movimentado no Discord tirava da lista as mensagens do WhatsApp que você ainda não tinha visto
+
+## 5.4.0 (31/12/2026)
+
+- Discord na barra: conversa direta, menção e canal que avisa aparecem do mesmo jeito que as do WhatsApp, em azul e com a foto de quem escreveu
+- O que você perdeu no Discord também fica guardado. Vale falar: tem mensagem no Discord?
+- A opção de tirar o quadradinho do Windows agora vale para o Discord também. Para desligar: Configurações, WhatsApp, Mensagens do Discord
+- Janelas por voz: coloca o navegador na esquerda e o Spotify na direita, divide a tela, joga essa janela pro outro lado, manda para a outra tela
+- Só o que importa: fecha tudo menos o Spotify, ou minimiza tudo menos o Discord. Se ele não achar o que é para ficar, não fecha nada
+- Corrigido: lê a mensagem da Ana no WhatsApp procurava alguém chamado Ana no WhatsApp
+
 ## 5.3.0 (31/12/2026)
 
 - O que você perdeu no WhatsApp fica guardado na barra: um símbolo mostra quantas são, e parar o mouse em cima abre a lista
